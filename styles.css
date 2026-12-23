@@ -247,3 +247,348 @@ section {
     }
 
 }
+
+/* =================================
+   SEKAI CONNECT — HERO SECTION
+================================= */
+
+.hero {
+    position: relative;
+    overflow: hidden;
+    min-height: 680px;
+    display: flex;
+    align-items: center;
+    background:
+        radial-gradient(
+            circle at 85% 45%,
+            rgba(241, 154, 203, 0.15),
+            transparent 32%
+        ),
+        radial-gradient(
+            circle at 10% 10%,
+            rgba(104, 217, 209, 0.12),
+            transparent 30%
+        ),
+        var(--background);
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 50px;
+    padding-top: 65px;
+    padding-bottom: 65px;
+}
+
+.hero-eyebrow {
+    display: inline-block;
+    padding: 8px 16px;
+    border: 1px solid rgba(128, 100, 232, 0.2);
+    border-radius: 30px;
+    background: var(--lavender);
+    color: var(--purple-dark);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+}
+
+.hero-text h1 {
+    margin-top: 25px;
+    font-family: var(--font-heading);
+    font-size: clamp(2.8rem, 5.3vw, 4.7rem);
+    line-height: 1.08;
+    letter-spacing: -0.045em;
+}
+
+.hero-text h1 span {
+    display: block;
+    color: var(--purple);
+}
+
+.hero-description {
+    max-width: 530px;
+    margin-top: 25px;
+    color: var(--muted);
+    font-size: 1.05rem;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 32px;
+}
+
+.hero-note {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 30px;
+    color: var(--muted);
+    font-size: 0.85rem;
+}
+
+.hero-note-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--turquoise);
+    box-shadow: 0 0 12px var(--turquoise);
+}
+
+/* GLOBE */
+
+.hero-visual {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 470px;
+}
+
+.globe {
+    position: relative;
+    width: min(370px, 75vw);
+    aspect-ratio: 1;
+    overflow: hidden;
+    border: 2px solid rgba(128, 100, 232, 0.25);
+    border-radius: 50%;
+    background:
+        radial-gradient(
+            circle at 35% 30%,
+            rgba(255, 255, 255, 0.95),
+            rgba(238, 233, 255, 0.8) 45%,
+            rgba(104, 217, 209, 0.22)
+        );
+    box-shadow:
+        0 0 0 18px rgba(128, 100, 232, 0.04),
+        0 0 0 38px rgba(241, 154, 203, 0.04),
+        0 25px 80px rgba(128, 100, 232, 0.15);
+}
+
+.globe-grid {
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    background:
+        linear-gradient(
+            90deg,
+            transparent 49.5%,
+            rgba(128, 100, 232, 0.17) 50%,
+            transparent 50.5%
+        ),
+        linear-gradient(
+            transparent 49.5%,
+            rgba(128, 100, 232, 0.17) 50%,
+            transparent 50.5%
+        );
+}
+
+.globe-grid::before,
+.globe-grid::after {
+    content: "";
+    position: absolute;
+    inset: 12% 27%;
+    border: 1px solid rgba(128, 100, 232, 0.17);
+    border-radius: 50%;
+}
+
+.globe-grid::after {
+    inset: 0 36%;
+}
+
+.globe-node {
+    position: absolute;
+    z-index: 2;
+    width: 15px;
+    height: 15px;
+    border: 3px solid white;
+    border-radius: 50%;
+    box-shadow: 0 0 15px currentColor;
+}
+
+.node-one {
+    top: 25%;
+    left: 35%;
+    color: var(--purple);
+    background: var(--purple);
+}
+
+.node-two {
+    top: 42%;
+    right: 23%;
+    color: var(--pink);
+    background: var(--pink);
+}
+
+.node-three {
+    bottom: 27%;
+    left: 30%;
+    color: var(--turquoise);
+    background: var(--turquoise);
+}
+
+.node-four {
+    top: 65%;
+    right: 35%;
+    color: var(--purple);
+    background: var(--purple);
+}
+
+.node-five {
+    top: 18%;
+    right: 40%;
+    color: var(--pink);
+    background: var(--pink);
+}
+
+.globe-connection {
+    position: absolute;
+    z-index: 1;
+    height: 2px;
+    background: linear-gradient(
+        90deg,
+        var(--purple),
+        var(--pink),
+        var(--turquoise)
+    );
+    transform-origin: left center;
+    opacity: 0.65;
+}
+
+.connection-one {
+    top: 29%;
+    left: 38%;
+    width: 145px;
+    transform: rotate(28deg);
+}
+
+.connection-two {
+    top: 46%;
+    left: 29%;
+    width: 150px;
+    transform: rotate(48deg);
+}
+
+.globe-decoration {
+    position: absolute;
+    width: 440px;
+    height: 440px;
+    border: 1px dashed rgba(128, 100, 232, 0.22);
+    border-radius: 50%;
+}
+
+.decoration-two {
+    width: 510px;
+    height: 510px;
+    border-color: rgba(241, 154, 203, 0.22);
+}
+
+.floating-label {
+    position: absolute;
+    padding: 11px 18px;
+    border: 1px solid rgba(128, 100, 232, 0.12);
+    border-radius: 30px;
+    background: white;
+    color: var(--purple-dark);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    box-shadow: 0 10px 30px rgba(41, 36, 59, 0.08);
+}
+
+.label-top {
+    top: 55px;
+    right: 5px;
+}
+
+.label-bottom {
+    bottom: 65px;
+    left: 0;
+}
+
+.hero-star {
+    position: absolute;
+    color: var(--pink);
+    font-size: 2rem;
+}
+
+.star-one {
+    top: 20px;
+    left: 20%;
+}
+
+.star-two {
+    right: 5%;
+    bottom: 25%;
+    color: var(--turquoise);
+}
+
+.star-three {
+    left: 5%;
+    top: 45%;
+    color: var(--purple);
+}
+
+/* HERO RESPONSIVE */
+
+@media (max-width: 850px) {
+
+    .hero-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .hero-description {
+        margin-inline: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-note {
+        justify-content: center;
+    }
+
+    .hero-visual {
+        min-height: 440px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .hero-text h1 {
+        font-size: 2.7rem;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .hero-buttons .button {
+        width: 100%;
+    }
+
+    .hero-visual {
+        min-height: 350px;
+    }
+
+    .globe-decoration {
+        width: 330px;
+        height: 330px;
+    }
+
+    .decoration-two {
+        width: 380px;
+        height: 380px;
+    }
+
+    .label-top {
+        right: 0;
+    }
+
+}
