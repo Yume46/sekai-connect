@@ -245,7 +245,42 @@ section {
     section {
         padding: 75px 0;
     }
+    /* MOBILE HERO */
 
+    .hero {
+        min-height: auto;
+        padding: 55px 0 35px;
+    }
+
+    .hero-content {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding-top: 20px;
+        padding-bottom: 20px;
+        text-align: center;
+    }
+
+    .hero-text h1 {
+        font-size: clamp(2.4rem, 9vw, 3.5rem);
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+        font-size: 1rem;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-note {
+        justify-content: center;
+    }
+
+    .hero-visual {
+        min-height: 350px;
+    }
 }
 
 /* =================================
