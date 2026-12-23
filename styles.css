@@ -1349,3 +1349,104 @@ section {
     }
 
 }
+/* =================================
+   CONTACT SECTION
+================================= */
+
+.contact-section {
+    padding: 110px 0;
+    text-align: center;
+    background: var(--lavender);
+}
+
+.contact-section .section-description {
+    margin: 0 auto 45px;
+}
+
+.contact-content {
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 40px;
+    background: var(--white);
+    border-radius: 24px;
+    box-shadow: 0 10px 35px rgba(93, 67, 184, 0.08);
+}
+
+.contact-content h3 {
+    font-family: var(--font-heading);
+    font-size: 1.7rem;
+    margin-bottom: 15px;
+}
+
+.contact-content p {
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+
+/* =================================
+   FOOTER
+================================= */
+
+.site-footer {
+    padding: 65px 0 25px;
+    background: #29243b;
+    color: var(--white);
+}
+
+.footer-brand {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.footer-brand h2 {
+    font-family: var(--font-heading);
+    font-size: 2rem;
+}
+
+.footer-brand span {
+    display: block;
+    color: var(--pink);
+    margin-top: 5px;
+}
+
+.footer-brand p {
+    color: #c8c2d8;
+    margin-top: 12px;
+}
+
+.footer-bottom {
+    padding-top: 25px;
+    border-top: 1px solid rgba(255,255,255,0.15);
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.footer-bottom p {
+    color: #c8c2d8;
+    font-size: 0.85rem;
+}
+
+
+/* =================================
+   CONTACT RESPONSIVE
+================================= */
+
+@media (max-width: 768px) {
+
+    .contact-section {
+        padding: 75px 0;
+    }
+
+    .contact-content {
+        padding: 30px 20px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+
+}
