@@ -1,7 +1,7 @@
 /* =================================
    SEKAI CONNECT — JAVASCRIPT
 ================================= */
-
+alert("Sekai Connect JavaScript is working!");
 // MOBILE NAVIGATION
 
 const menuToggle = document.querySelector('.menu-toggle');
