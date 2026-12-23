@@ -10,13 +10,39 @@ const navLinks = document.querySelector('.nav-links');
 
 if (menuToggle && navLinks) {
 
+    function openMenu() {
+
+        navLinks.classList.add('active');
+
+        menuToggle.setAttribute('aria-expanded', 'true');
+        menuToggle.setAttribute('aria-label', 'Close navigation menu');
+
+        menuToggle.textContent = '✕';
+
+    }
+
+    function closeMenu() {
+
+        navLinks.classList.remove('active');
+
+        menuToggle.setAttribute('aria-expanded', 'false');
+        menuToggle.setAttribute('aria-label', 'Open navigation menu');
+
+        menuToggle.textContent = '☰';
+
+    }
+
+    // Toggle mobile navigation
+
     menuToggle.addEventListener('click', () => {
 
-        const isOpen = navLinks.classList.toggle('active');
+        const isOpen = navLinks.classList.contains('active');
 
-        menuToggle.setAttribute('aria-expanded', isOpen);
-
-        menuToggle.textContent = isOpen ? '✕' : '☰';
+        if (isOpen) {
+            closeMenu();
+        } else {
+            openMenu();
+        }
 
     });
 
@@ -24,15 +50,20 @@ if (menuToggle && navLinks) {
 
     navLinks.querySelectorAll('a').forEach(link => {
 
-        link.addEventListener('click', () => {
+        link.addEventListener('click', closeMenu);
 
-            navLinks.classList.remove('active');
+    });
 
-            menuToggle.setAttribute('aria-expanded', 'false');
+    // Close menu with Escape key
 
-            menuToggle.textContent = '☰';
+    document.addEventListener('keydown', event => {
 
-        });
+        if (event.key === 'Escape' && navLinks.classList.contains('active')) {
+
+            closeMenu();
+            menuToggle.focus();
+
+        }
 
     });
 
