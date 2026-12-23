@@ -592,3 +592,133 @@ section {
     }
 
 }
+
+/* =================================
+   ABOUT SEKAI CONNECT
+================================= */
+
+.about-section {
+    background: white;
+}
+
+.about-heading {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 65px;
+}
+
+.about-heading .section-title span {
+    display: block;
+    color: var(--purple);
+}
+
+.about-heading .section-description {
+    margin-inline: auto;
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    align-items: center;
+    gap: 75px;
+}
+
+.about-main p {
+    color: var(--muted);
+    margin-bottom: 20px;
+}
+
+.about-main .about-intro {
+    color: var(--text);
+    font-family: var(--font-heading);
+    font-size: 1.55rem;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.about-link {
+    display: inline-block;
+    margin-top: 12px;
+    color: var(--purple-dark);
+    font-weight: 700;
+    transition: 0.2s ease;
+}
+
+.about-link:hover {
+    color: var(--pink);
+    transform: translateX(4px);
+}
+
+.about-values {
+    display: grid;
+    gap: 18px;
+}
+
+.value-card {
+    position: relative;
+    padding: 25px 30px;
+    border-radius: 20px;
+    border: 1px solid transparent;
+    transition: transform 0.25s ease;
+}
+
+.value-card:hover {
+    transform: translateY(-4px);
+}
+
+.value-purple {
+    background: #f0ecff;
+    border-color: #e3dcff;
+}
+
+.value-pink {
+    background: #fff0f7;
+    border-color: #f9d9e9;
+}
+
+.value-turquoise {
+    background: #eafbf9;
+    border-color: #d2f2ed;
+}
+
+.value-number {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    font-family: var(--font-heading);
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: rgba(41, 36, 59, 0.35);
+}
+
+.value-icon {
+    font-size: 1.7rem;
+    margin-bottom: 10px;
+}
+
+.value-card h3 {
+    font-family: var(--font-heading);
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+}
+
+.value-card p {
+    max-width: 390px;
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+/* ABOUT RESPONSIVE */
+
+@media (max-width: 850px) {
+
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .about-heading {
+        margin-bottom: 45px;
+    }
+
+}
