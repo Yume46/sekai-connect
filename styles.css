@@ -1486,3 +1486,64 @@ button:focus-visible {
     }
 
 }
+/* =================================
+   INTERACTION POLISH
+================================= */
+
+/* Smooth link interactions */
+
+a {
+    transition: color 0.2s ease;
+}
+
+/* Button hover and active states */
+
+.button {
+    transition:
+        background 0.25s ease,
+        color 0.25s ease,
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.button:active {
+    transform: scale(0.97);
+}
+
+/* Navigation interaction */
+
+.nav-links a:not(.nav-cta) {
+    position: relative;
+}
+
+.nav-links a:not(.nav-cta)::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0;
+    height: 2px;
+    background: var(--purple);
+    transition: width 0.25s ease;
+}
+
+.nav-links a:not(.nav-cta):hover::after {
+    width: 100%;
+}
+
+/* Better card interactions */
+
+.service-card,
+.project-card,
+.involved-card,
+.value-card {
+    will-change: transform;
+}
+
+/* Better tap feedback */
+
+button,
+.button,
+.nav-links a {
+    -webkit-tap-highlight-color: transparent;
+}
