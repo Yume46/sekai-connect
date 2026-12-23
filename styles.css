@@ -221,17 +221,20 @@ section {
         display: block;
     }
 
-    .nav-links {
+        .nav-links {
         display: none;
         position: absolute;
         top: 82px;
         left: 0;
         right: 0;
-        padding: 25px 5%;
+        padding: 25px 6%;
         flex-direction: column;
-        align-items: flex-start;
+        align-items: stretch;
+        gap: 18px;
         background: var(--background);
         border-bottom: 1px solid rgba(128, 100, 232, 0.1);
+        box-shadow: 0 15px 25px rgba(41, 36, 59, 0.08);
+        z-index: 1000;
     }
 
     .nav-links.active {
