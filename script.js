@@ -24,7 +24,7 @@ if (menuToggle && navLinks) {
     }
 
     menuToggle.addEventListener('click', () => {
-alert("Menu button click detected!");
+
         const isOpen = navLinks.classList.contains('active');
 
         if (isOpen) {
