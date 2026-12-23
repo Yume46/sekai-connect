@@ -722,3 +722,149 @@ section {
     }
 
 }
+
+/* =================================
+   WHAT WE DO
+================================= */
+
+.what-we-do {
+    background: var(--background);
+}
+
+.what-heading {
+    text-align: center;
+    max-width: 760px;
+    margin: 0 auto 60px;
+}
+
+.what-heading .section-title span {
+    display: block;
+    color: var(--purple);
+}
+
+.what-heading .section-description {
+    margin-inline: auto;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.service-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-height: 390px;
+    padding: 32px;
+    border: 1px solid transparent;
+    border-radius: 24px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 20px 45px rgba(41, 36, 59, 0.08);
+}
+
+.service-community {
+    background: #f0ecff;
+    border-color: #e3dcff;
+}
+
+.service-events {
+    background: #fff0f7;
+    border-color: #f9d9e9;
+}
+
+.service-creators {
+    background: #eafbf9;
+    border-color: #d2f2ed;
+}
+
+.service-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 65px;
+    height: 65px;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.75);
+    font-size: 1.9rem;
+    margin-bottom: 28px;
+}
+
+.service-category {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    color: var(--purple-dark);
+}
+
+.service-card h3 {
+    margin-top: 8px;
+    font-family: var(--font-heading);
+    font-size: 1.55rem;
+}
+
+.service-card p {
+    margin-top: 13px;
+    color: var(--muted);
+    font-size: 0.92rem;
+}
+
+.service-card a {
+    display: inline-block;
+    width: fit-content;
+    margin-top: auto;
+    padding-top: 28px;
+    color: var(--purple-dark);
+    font-weight: 700;
+    font-size: 0.88rem;
+}
+
+.service-card a:hover {
+    color: var(--pink);
+}
+
+.service-number {
+    position: absolute;
+    right: 25px;
+    top: 20px;
+    font-family: var(--font-heading);
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: rgba(41, 36, 59, 0.3);
+}
+
+.what-footer {
+    margin-top: 45px;
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+/* WHAT WE DO RESPONSIVE */
+
+@media (max-width: 950px) {
+
+    .services-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .service-card {
+        min-height: 340px;
+    }
+
+}
